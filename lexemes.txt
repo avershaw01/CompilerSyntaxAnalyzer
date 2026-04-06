@@ -1,0 +1,5 @@
+t_integer integer
+t_id x
+s_comma ,
+t_id y
+s_semicolon ;
